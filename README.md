@@ -2,6 +2,14 @@
 
 Proyecto para elaborar mapas con Python: procesamiento de datos vectoriales y ráster, clasificación temática y generación de mapas estáticos e interactivos.
 
+## Mapas publicados
+
+Los mapas interactivos se publican con GitHub Pages:
+
+- [Principales ciudades del Perú por población](https://joaquinarriaga.github.io/mapas-tavera/mapas/ciudades_peru.html) — generado por `scripts/ejemplo_ciudades_peru.py`
+
+![Principales ciudades del Perú por población](mapas/ciudades_peru.png)
+
 ## Estructura
 
 ```
